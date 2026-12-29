@@ -1,0 +1,618 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Build completed successfully (65 jobs).
+'TriDHTT.CransPowers.General.pullbackGeneral' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.General.detectsGeneral' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.General.general_powers_injective' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.General.general_no_periodic' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.General.general_no_finite' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.General.general_no_finite_or_periodic' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.CyclicEven' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.cyclicEvenKoszul' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.cyclicEven_odd_one' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.cyclicEven_not_sharp' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.cyclicEven_no_finite_or_periodic' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.InfiniteRes' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.infiniteResHomBiequiv' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.infiniteResBiequiv' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.CyclicFamily.cyclicEven_complete_dichotomy' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.GeneralWord.wordGrayCategory' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.GeneralWord.wordBraidedGrayMonoid' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.GeneralWord.wordCrans4Tas' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.GeneralWord.general_word_crans4tas_exists' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.Braid.assoc' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.Braid.R_inv' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.Braid.R_rev' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.Braid.first_strict' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.Braid.second_strict' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.Braid.mixed_sharp' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.evalB' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.FreeBraid.evalStep_inv_eq' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.FreeBraid.evalStep_comm' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.FreeBraid.evalWord_ins' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.FreeBraid.evalB_comp' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.evalB_whiskerL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeBraid.evalB_whiskerR' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.eval' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.FreeAlt.freeAltGrayCategory' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.freeAltCrans4Tas' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAltBiequiv.freeAltHomBiequiv' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAltBiequiv.freeAlt_braided_biequiv' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAltBiequiv.odd_gate_resolved' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAltBiequiv.coherent_sharp_resolution' depends on axioms: [propext, Quot.sound]
+Checking CellGrid
+'TriDHTT.CransPowers.Coherent.Grid.normal' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.unique' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.natural' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.cutRow' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.cutCol' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.cube' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.middle' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.outerLeft' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Grid.outerRight' does not depend on any axioms
+Checking CellDiamond
+'TriDHTT.CransPowers.Coherent.Diamond.blocked' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.normalize' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.decrease' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.same' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Diamond.Action.flip' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Diamond.Action.cut_under' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.swap_under' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.diamond' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.to_normal' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.coherent' depends on axioms: [propext, Quot.sound]
+Checking CellPaths
+'TriDHTT.CransPowers.Coherent.Diamond.Action.classify' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.compose' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.bijective' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.mixed' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.second' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Diamond.Action.associativity' depends on axioms: [propext, Quot.sound]
+Checking CellEval
+'TriDHTT.CransPowers.Coherent.Wire.reverse' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.context' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.cut_tail' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.swap_tail' depends on axioms: [propext]
+Checking CellCritical
+'TriDHTT.CransPowers.Coherent.Wire.pure_erase' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.overlap' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.critical_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.zigzag' depends on axioms: [propext, Quot.sound]
+Checking CellSuffix
+'TriDHTT.CransPowers.Coherent.Wire.edge_pad' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.path_pad' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.suffix' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.from_three' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.three_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.three_zigzag' depends on axioms: [propext, Quot.sound]
+Checking CellComparison
+'TriDHTT.CransPowers.Coherent.Wire.comparison' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.cocycle' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.mixed' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.second' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.agrees_iff' depends on axioms: [propext, Quot.sound]
+Checking CellRestriction
+'TriDHTT.CransPowers.Coherent.Wire.restricted' depends on axioms: [propext, Quot.sound]
+Checking CellRoute
+'TriDHTT.CransPowers.Coherent.Wire.Route.route_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Route.under_cell' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.Route.pad_cell' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.Route.canonical_left' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Route.canonical_right' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Route.exchange' depends on axioms: [propext, Quot.sound]
+Checking CellExchange
+'TriDHTT.CransPowers.Coherent.Wire.Route.edge_exchange' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.Route.unconditional_exchange' depends on axioms: [propext]
+Checking CellSix
+'TriDHTT.CransPowers.Coherent.Wire.Six.cube' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.Six.cube_nontrivial' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.Six.cancel₁' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.Six.cancel₂' depends on axioms: [propext]
+Checking JointProbe
+'TriDHTT.CransPowers.Coherent.Joint.ofCoordinates' does not depend on any axioms
+Checking JointWeight
+'TriDHTT.CransPowers.Coherent.Joint.Weight.gray' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Joint.Weight.weighted' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Joint.Weight.square' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Joint.Weight.transported' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Joint.Weight.notSeparated' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Joint.Weight.noSeparatedProxy' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Joint.Weight.odd' depends on axioms: [propext, Quot.sound]
+Checking GridPacking
+'TriDHTT.CransPowers.Coherent.Wire.Packed.faithful' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Wire.Packed.ll' depends on axioms: [propext, Quot.sound]
+Checking GridSteps
+'TriDHTT.CransPowers.Coherent.Wire.Packed.C_cons' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.C_zero' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.C_back' depends on axioms: [propext, Quot.sound]
+Checking GridRead
+'TriDHTT.CransPowers.Coherent.Wire.Packed.cross_pad' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.inner' depends on axioms: [propext, Quot.sound]
+Checking GridLocal
+Checking GridImages
+'TriDHTT.CransPowers.Coherent.Wire.Packed.row_cancel' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.col_transport' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.cube_transport' depends on axioms: [propext, Quot.sound]
+Checking GridBase
+'TriDHTT.CransPowers.Coherent.Wire.Packed.frontZero' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.rearZero' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.tripleZero' depends on axioms: [propext, Quot.sound]
+Checking GridShort
+Checking GridInduction
+'TriDHTT.CransPowers.Coherent.Wire.Packed.frontAll' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.rearAll' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.tripleAll' depends on axioms: [propext, Quot.sound]
+Checking GridCoherence
+'TriDHTT.CransPowers.Coherent.Wire.Packed.first_pair' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.second_pair' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.third_pair' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.critical' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.all_paths' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.all_routes' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.agreement' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.all_three' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.zigzags' depends on axioms: [propext, Quot.sound]
+Checking GridInsertion
+'TriDHTT.CransPowers.Coherent.Wire.Packed.insert_exact' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.append_exact' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.braid_exact' depends on axioms: [propext, Quot.sound]
+Checking GridAssociativity
+'TriDHTT.CransPowers.Coherent.Wire.Packed.evalB_comp_assoc' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.leftUnit' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.rightUnit' depends on axioms: [propext, Quot.sound]
+Checking GridResults
+'TriDHTT.CransPowers.Coherent.Wire.Packed.cut_swap' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.swap_cut' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.cube' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.route_classification' depends on axioms: [propext, Quot.sound]
+Checking GridWitness
+'TriDHTT.CransPowers.Coherent.Wire.Packed.Example.weighted_assoc' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.Example.arbitrary_four' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.Example.odd_cube' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.Example.odd_compositor' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Wire.Packed.Example.weighted_beyond' depends on axioms: [propext, Quot.sound]
+Checking MixCalculus
+Checking MixAssoc
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.eval_comp_assoc' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.mu_left' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.mu_right' depends on axioms: [propext, Quot.sound]
+Checking MixConj
+Checking MixStrict
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.h_assoc' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.h_inter' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.strict' depends on axioms: [propext, Quot.sound]
+Checking MixEval
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.E' depends on axioms: [propext, Quot.sound]
+Checking MixPlain
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.cleanL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.cleanR' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.clean_end' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.clean_post' depends on axioms: [propext, Quot.sound]
+Checking MixSection
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.J' depends on axioms: [propext, Quot.sound]
+Checking MixUnit
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.unitEquiv' depends on axioms: [propext, Quot.sound]
+Checking MixBoundary
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.dnStep' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.unStep' depends on axioms: [propext, Quot.sound]
+Checking MixDown
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.counitTo' depends on axioms: [propext, Quot.sound]
+Checking MixUp
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.counitInv' depends on axioms: [propext, Quot.sound]
+Checking MixBiequiv
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.counitEquiv' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.homBiequiv' depends on axioms: [propext, Quot.sound]
+Checking MixAction
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.two_id' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.two_vertical' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.reduction' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.two_horizontal' depends on axioms: [propext, Quot.sound]
+Checking MixPrefix
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.TensorLeft.risePath' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.TensorLeft.leftBasis' depends on axioms: [propext, Quot.sound]
+Checking MixSuffix
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.TensorRight.extendC' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.TensorRight.extendPath' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.TensorRight.rightBasis' depends on axioms: [propext, Quot.sound]
+Checking MixTensor
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.tensor_mu' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.tensor_horizontal' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.tensorFunctor' depends on axioms: [propext, Quot.sound]
+Checking MixTransport
+Checking MixGrayCore
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.grayCore' depends on axioms: [propext, Quot.sound]
+Checking MixInter
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.cross_inv' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.inv_cross' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.natural' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.idleL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.idleR' depends on axioms: [propext, Quot.sound]
+Checking MixPadding
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.leftInter' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.rightInter' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.middleInter' depends on axioms: [propext, Quot.sound]
+Checking MixPaste
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.rowSquare' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Cubical.colSquare' depends on axioms: [propext, Quot.sound]
+Checking MixGray
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.gray' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.monoid' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.underlyingBiequiv' depends on axioms: [propext, Quot.sound]
+Checking MixWitness
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.impossible' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.odd_cross' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.diagram' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.witness' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.noncollapse' depends on axioms: [propext, Quot.sound]
+Checking MixResults
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.first' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.second' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.blocks' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.inter_sign' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.comparison' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.keep_tick' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.test' depends on axioms: [propext, Quot.sound]
+Checking MixTile
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Sharp.tile' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Sharp.atomSharp' depends on axioms: [propext, Quot.sound]
+Checking MixSharp
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Sharp.pureInter' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Sharp.mixed_sharp' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Sharp.weighted_sharp' depends on axioms: [propext, Quot.sound]
+Checking SlideChart
+Checking SlideFrame
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.align' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.crossing' depends on axioms: [propext, Quot.sound]
+Checking SlideMoves
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.step₁' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.step₂' depends on axioms: [propext, Quot.sound]
+Checking SlideNat
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.natural₁' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.natural₂' depends on axioms: [propext, Quot.sound]
+Checking SlideIdle
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.idle₁' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.idle₂' depends on axioms: [propext, Quot.sound]
+Checking SlideExpand
+Checking SlideCompose
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.combine₁' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.combine₂' depends on axioms: [propext, Quot.sound]
+Checking SlideLaws
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.comp₁' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.comp₂' depends on axioms: [propext, Quot.sound]
+Checking SlideCube
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.cube' depends on axioms: [propext, Quot.sound]
+Checking SlideSharp
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.braided' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.sharp' depends on axioms: [propext, Quot.sound]
+Checking SlideTensor
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.braidCell' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.readB' depends on axioms: [propext, Quot.sound]
+Checking SlidePads
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.cellsL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.idL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.compL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.cellsR' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.idR' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.compR' depends on axioms: [propext, Quot.sound]
+Checking SlideSwap
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.backSquare' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.swap' depends on axioms: [propext, Quot.sound]
+Checking SlideBraiding
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.b_move₁' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.b_move₂' depends on axioms: [propext, Quot.sound]
+Checking SlideResolution
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.evaluation' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.resolution' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.exists_resolution' depends on axioms: [propext, Quot.sound]
+Checking SlideWitness
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.weighted_resolution' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.four_detection' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.dichotomy' depends on axioms: [propext, Quot.sound]
+Checking SlideLift
+Checking SlideNames
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.cmp' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.cmpImage' depends on axioms: [propext, Quot.sound]
+Checking SlidePaths
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.pathCmp' depends on axioms: [propext, Quot.sound]
+Checking SlideFlat
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.idL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.idR' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.compL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.compR' depends on axioms: [propext, Quot.sound]
+Checking SlideCells
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.cellsL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.cellsR' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.readInter' depends on axioms: [propext, Quot.sound]
+Checking SlideSquare
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.swap' depends on axioms: [propext, Quot.sound]
+Checking SlideCompare
+Checking SlideReturn
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.b_move₁' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.b_move₂' depends on axioms: [propext, Quot.sound]
+Checking SlideInclusion
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.inclusion' depends on axioms: [propext, Quot.sound]
+Checking SlideTheorem
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.bothWays' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.sharp_resolution' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.two_sided_resolution' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.weighted_two_sided' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.four_two_sided' depends on axioms: [propext, Quot.sound]
+Combined import and type check
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.eval_comp_assoc (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid)
+  {w x y z : List A.Obj} (a : TriDHTT.CransPowers.Coherent.FreeAlt.Hom1 A y z)
+  (b : TriDHTT.CransPowers.Coherent.FreeAlt.Hom1 A x y) (c : TriDHTT.CransPowers.Coherent.FreeAlt.Hom1 A w x) :
+  A.vcomp (A.eqToHom₂ ⋯)
+      (A.vcomp
+        (A.whiskerR₁ (TriDHTT.CransPowers.Coherent.FreeAlt.eval_comp A a b).hom
+          (TriDHTT.CransPowers.Coherent.FreeAlt.eval A c))
+        (TriDHTT.CransPowers.Coherent.FreeAlt.eval_comp A (TriDHTT.CransPowers.Coherent.FreeAlt.comp1 A a b) c).hom) =
+    A.vcomp
+      (A.whiskerL₁ (TriDHTT.CransPowers.Coherent.FreeAlt.eval A a)
+        (TriDHTT.CransPowers.Coherent.FreeAlt.eval_comp A b c).hom)
+      (A.vcomp
+        (TriDHTT.CransPowers.Coherent.FreeAlt.eval_comp A a (TriDHTT.CransPowers.Coherent.FreeAlt.comp1 A b c)).hom
+        (A.eqToHom₂ ⋯))
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.strict (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.Strict2Cat
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.E (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.Pseudofunctor (B A) A.homBicat
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.J (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.Pseudofunctor A.homBicat (B A)
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.homBiequiv (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.Biequivalence A.homBicat (B A)
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Side.tensorFunctor {A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid}
+  (s : Side) (a : List A.Obj) : TriDHTT.Strict2Functor (strict A) (strict A)
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.gray (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.GrayCategory
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.underlyingBiequiv (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.Biequivalence A.homBicat (monoid A).homBicat
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Test.test :
+  (∀ (F : TriDHTT.CransPowers.Coherent.Check.Read Test.W), ¬TriDHTT.CransPowers.Coherent.Check.Laws Test.W F) ∧
+    Nonempty (TriDHTT.Biequivalence Test.W.homBicat Test.grayWitness.homBicat) ∧
+      Test.odd ≠ Test.W.id₁ (TriDHTT.CransPowers.Coherent.FreeBraid.foldObj Test.W Test.X) ∧
+        (TriDHTT.CransPowers.Coherent.FreeAlt.eval_comp Test.W Test.top Test.midBlock).hom.fst.snd.val = true ∧
+          (TriDHTT.CransPowers.Coherent.FreeAlt.freeInter Test.heavy Test.heavy).fst.snd.val = true
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Sharp.pureInter (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid)
+  {x y z w : List A.Obj} (g : TriDHTT.CransPowers.Coherent.FreeBraid.Braid x y)
+  (f : TriDHTT.CransPowers.Coherent.FreeBraid.Braid z w) :
+  Sharp.inert (TriDHTT.CransPowers.Coherent.FreeAlt.Hom1.pure g) (TriDHTT.CransPowers.Coherent.FreeAlt.Hom1.pure f)
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Sharp.mixed_sharp (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid)
+  (a b c d : List A.Obj) :
+  (monoid A).hom2Cat.IsEqToHom₂
+    ((monoid A).inter (TriDHTT.CransPowers.Coherent.FreeAlt.freeR A a c)
+      (TriDHTT.CransPowers.Coherent.FreeAlt.freeR A b d))
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.sharp (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.CransPowers.Bridge.StandardCrans4Tas
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.evaluation (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.CransPowers.Bridge.StandardBraidedMonoidalBiequiv (Slide.braided A) A
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.resolution (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  (C : TriDHTT.CransPowers.Bridge.StandardCrans4Tas) ×
+    TriDHTT.CransPowers.Bridge.StandardBraidedMonoidalBiequiv C.toBraidedGrayMonoid A
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.weighted_resolution :
+  (∀ (F : TriDHTT.CransPowers.Coherent.Check.Read Test.W), ¬TriDHTT.CransPowers.Coherent.Check.Laws Test.W F) ∧
+    Nonempty
+        (TriDHTT.CransPowers.Bridge.StandardBraidedMonoidalBiequiv (Slide.sharp Test.W).toBraidedGrayMonoid Test.W) ∧
+      ((Slide.evaluation Test.W).F.mapCompHom Test.top Test.midBlock).fst.snd.val = true ∧
+        ((Slide.evaluation Test.W).F.mapCompInv Test.top Test.midBlock).fst.snd.val = true ∧
+          ((Slide.evaluation Test.W).F.mapHom2 ((Slide.sharp Test.W).inter Test.heavy Test.heavy)).fst.snd.val = true ∧
+            Test.odd ≠ Test.W.id₁ (TriDHTT.CransPowers.Coherent.FreeBraid.foldObj Test.W Test.X)
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.dichotomy {D : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid}
+  (F : TriDHTT.CransPowers.KoszulComparison D.G D.o) (a : D.Obj)
+  (h : F.parity { base := D.tensor a a, cell := D.R a a } = true) :
+  (∀ (C : TriDHTT.CransPowers.Bridge.StandardCrans4Tas) (n : Nat) (code : C.Obj → Fin n),
+      (∀ (x y : C.Obj), code x = code y → x = y) →
+        ∀ (a : TriDHTT.CransPowers.Bridge.StandardBraidedMonoidalBiequiv C.toBraidedGrayMonoid D), False) ∧
+    (∀ (C : TriDHTT.CransPowers.Bridge.StandardCrans4Tas),
+        (∀ (x : C.Obj), ∃ m n, m ≠ n ∧ C.power x m = C.power x n) →
+          ∀ (a : TriDHTT.CransPowers.Bridge.StandardBraidedMonoidalBiequiv C.toBraidedGrayMonoid D), False) ∧
+      ∃ C E, ∀ (m n : Nat), C.power (E.inv.mapObj a) m = C.power (E.inv.mapObj a) n → m = n
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.four_detection :
+  Slide.fourEquiv.pullback.parity
+        ((Slide.sharp TriDHTT.CransPowers.Bridge.fourBraidedGrayMonoid).towerAt Slide.fourEquiv.oddObject).cross =
+      true ∧
+    ∀ (m n : Nat),
+      (Slide.sharp TriDHTT.CransPowers.Bridge.fourBraidedGrayMonoid).power Slide.fourEquiv.oddObject m =
+          (Slide.sharp TriDHTT.CransPowers.Bridge.fourBraidedGrayMonoid).power Slide.fourEquiv.oddObject n →
+        m = n
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.Include.inclusion (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  TriDHTT.CransPowers.Bridge.StandardBraidedMonoidalBiequiv A (Slide.braided A)
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.sharp_resolution (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) :
+  (C : TriDHTT.CransPowers.Bridge.StandardCrans4Tas) × Slide.TwoSided A C
+TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.two_sided_resolution
+  (A : TriDHTT.CransPowers.Bridge.BraidedGrayMonoid) : ∃ C, Nonempty (Slide.TwoSided A C)
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.bothWays' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.weighted_two_sided' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.four_two_sided' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.sharp_resolution' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.FreeAlt.Mixed.Slide.dichotomy' depends on axioms: [propext, Quot.sound]
+matched dependency TriDHTT.CransPowers.Coherent.Wire.Packed.faithful
+Checked 2028 reachable declarations with TriDHTT in their name
+Original build warning headers
+warning: CransDichotomy/CyclicFamily.lean:302:66: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:303:66: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:304:46: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:304:64: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:305:40: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:306:46: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:306:64: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:307:40: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:308:66: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:308:280: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:309:66: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:309:280: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:313:15: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:314:6: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:440:15: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:539:15: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:539:36: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:539:57: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:539:82: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:589:36: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:613:36: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:726:31: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:742:31: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:1005:47: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:1010:15: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:1010:25: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:1010:47: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:1015:15: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:1015:47: This simp argument is unused:
+warning: CransDichotomy/CyclicFamily.lean:1051:13: This simp argument is unused:
+     134 CellComparison.lean
+     132 CellCritical.lean
+     274 CellDiamond.lean
+     257 CellEval.lean
+      48 CellExchange.lean
+     165 CellGrid.lean
+     118 CellPaths.lean
+      95 CellRestriction.lean
+     147 CellRoute.lean
+      55 CellSix.lean
+     204 CellSuffix.lean
+     128 GridAssociativity.lean
+      56 GridBase.lean
+      87 GridCoherence.lean
+      96 GridImages.lean
+      78 GridInduction.lean
+     105 GridInsertion.lean
+      65 GridLocal.lean
+     172 GridPacking.lean
+     101 GridRead.lean
+      35 GridResults.lean
+      64 GridShort.lean
+     119 GridSteps.lean
+      80 GridWitness.lean
+      54 JointProbe.lean
+     256 JointWeight.lean
+     185 MixAction.lean
+      89 MixAssoc.lean
+      84 MixBiequiv.lean
+     119 MixBoundary.lean
+      65 MixCalculus.lean
+      81 MixConj.lean
+      49 MixDown.lean
+      71 MixEval.lean
+      62 MixGray.lean
+     125 MixGrayCore.lean
+     131 MixInter.lean
+      92 MixPadding.lean
+     166 MixPaste.lean
+     152 MixPlain.lean
+     118 MixPrefix.lean
+     100 MixResults.lean
+     104 MixSection.lean
+     114 MixSharp.lean
+     106 MixStrict.lean
+     176 MixSuffix.lean
+      48 MixTensor.lean
+     136 MixTile.lean
+     191 MixTransport.lean
+     110 MixUnit.lean
+      47 MixUp.lean
+      58 MixWitness.lean
+      89 SlideBraiding.lean
+      46 SlideCells.lean
+     115 SlideChart.lean
+      50 SlideCompare.lean
+      73 SlideCompose.lean
+      57 SlideCube.lean
+      38 SlideExpand.lean
+     118 SlideFlat.lean
+      59 SlideFrame.lean
+      64 SlideIdle.lean
+      45 SlideInclusion.lean
+      54 SlideLaws.lean
+      63 SlideLift.lean
+      65 SlideMoves.lean
+      59 SlideNames.lean
+      43 SlideNat.lean
+     114 SlidePads.lean
+      44 SlidePaths.lean
+      50 SlideResolution.lean
+      86 SlideReturn.lean
+      74 SlideSharp.lean
+      56 SlideSquare.lean
+      55 SlideSwap.lean
+      67 SlideTensor.lean
+      55 SlideTheorem.lean
+      53 SlideWitness.lean
+    7596 total
+Forbidden token scan clean
+3e97cff98b14e66c53f263aeddb486a3d1f92ddf9579fc7984a1c8b92cdabc65  CellComparison.lean
+d42bceac4313f9605fddb257954dd8a50cef2026cebbb481b31309476bf834b8  CellCritical.lean
+cd42b00f9bf18890c3805c53c824f8d142c9a0bb50d6f3aa54574300358e9535  CellDiamond.lean
+0248675f92dfea79394d48abdd7641a3f829659de89120543633be7173c7f254  CellEval.lean
+462b33c1421c0bbfa0a62019cb0a1bf9881e54c5e2ac392d31519f09ca8a0703  CellExchange.lean
+51649cf821ce73d8aaa8a4def218246718c94f9f78ada42034c741cc065e2b86  CellGrid.lean
+51a750df963357916babcc5dc233419fc01321fd0efc0b2cc1826dfc7b5104b5  CellPaths.lean
+fd1764c48b2acffce4aa0776c5d83ab293ae32614a64f3189447efbb430cc474  CellRestriction.lean
+32d138da60c5665347f7ce7e60cab6af9f4623c9f6d28d867ca349699654148f  CellRoute.lean
+a5f8c409838e7d287df1e20629852bfe0988d44d9f7c8718cb650976d1d98230  CellSix.lean
+33577e552e34bb662f77eed4082e7540ee748a42fc4c3bf3211539de187d6076  CellSuffix.lean
+00758ea1c3d5ee240bc7324cb3804e1e7cedcfc7ac9a70e26d2a0b9e1df91ce6  GridAssociativity.lean
+860178f9a8849505bcf74260c9ea6de8fe5353e629ec066e80e22d28b5987a87  GridBase.lean
+91757f7dfff66ab72c691c89d1daad2e5a8bd3e6b2ade5a432eac7c5df95b654  GridCoherence.lean
+ab8a75b546723ec7d35c350280c91f7324c6f8cd1d0433b88932d105001b93c3  GridImages.lean
+dcb58f4033ad5e3730f08d0343c1174ad452ed40b0aa746babcb527f67ba30b1  GridInduction.lean
+16fd0acd4a4ce7a8ccf88470d668ec2377405c06e79f5b1dda07689c24b52351  GridInsertion.lean
+fd2268533416f0e231be3601636243553b6dfd43d7373a8c92f185a4f9776bca  GridLocal.lean
+a4415e080a9ea65f0547cf066938e5809fcc309768a5d38e89cc8c15db0a8656  GridPacking.lean
+259cb666bfa2dffbaf4b1be02a96442a963a2ac93fcd9856efc4c03e1af4c178  GridRead.lean
+59ade7f98d84f04958ae74d5b6aaf9faf70bfdaa9d61ede0c598ee16f5e3b830  GridResults.lean
+6a4e113c3e409ed69b4b8a33182d1f3cd7e1e8916536678c28c83aec3c43b28e  GridShort.lean
+812814fa6a83eabdf0ef59fb7517ced05267ccf257bd82cdb16660e939cced59  GridSteps.lean
+9df36215199461f6d3e856cfe4e37b27b2843a67ad6ee3e4fd06eb34c3bdf996  GridWitness.lean
+6866d2458a9d3b265fde90acfb502259cde0b3013262c09af6b846041340413c  JointProbe.lean
+59a707a0912895fa261cf444269db042bb76ebba52b1f6b7510cebe61a675786  JointWeight.lean
+a0f6bd518688b565062d85a4a8dd7955fa2b8fe8f778fc32d33a7aa402004d6f  MixAction.lean
+0d9284acb1d47e680b32fe415a124d1c1735a0ec100dc06ba936275285065048  MixAssoc.lean
+84fe810a14c11dfe48f75034576e7bae176f922fa8abf42deb11c55c624c9911  MixBiequiv.lean
+386a40f1c3d67977b245d32ce53c4bda5c055800fb5505e6c5de1c97b4992f25  MixBoundary.lean
+96381b1731b5d21f70ef6b3ef4353e23a305cf970b994f1dafc37a05a76413fb  MixCalculus.lean
+9659da529e0176094998453d0ad4b11b2a3999d484a7ce1b7439a86a4d4c11b5  MixConj.lean
+57e352fe2e93dbe91c7c474c882356d988f3323f75fc6d0192df36cf352b1764  MixDown.lean
+691bdb391fd29899bd473c94392b4a8e34ff9e4e042cb91a25da745da843b64d  MixEval.lean
+780001ebca21deec1f58273a284872bf608aa854987054d73702c1d5e37b182d  MixGray.lean
+ec15e79db1a0e458a82d03aa73acafc46f03e27bdeb083b9dba020f5b91cf903  MixGrayCore.lean
+2aeee0bb7d32ce4ad4c5ba5544e6f226570cb5108ccf0e9e4708c8c24573eb12  MixInter.lean
+ce8cb3a3d47be082ef013c7a2100f188e0ef40e5dfb085fb745c33c73734c2d4  MixPadding.lean
+169961195b40fe80e9591afc35a459bc32ecd497ba7d48066a4766e242a54757  MixPaste.lean
+134d09eb578a243540f7d1ba3b9d3e236bfed8097aed3697f338a422774e36c0  MixPlain.lean
+3a76b582757b2183440215be7f7ec44cb411e51e7a0ab95ce8a3182a7a08a226  MixPrefix.lean
+5116032d79d356d7e14b59d589f2458960e39ab12ad4de4faf02469097d9c6d4  MixResults.lean
+ef3b2c45602ae9e1b9bfb33df78daafab7fec5be68af7f8b44d95195c67af9e3  MixSection.lean
+420fb15c3830c1ad9dc6b1fd389c2ef0cbd84b7dc69122f513ab5d032eb5c7c3  MixSharp.lean
+967d62dc942c9445b4e80b646385c379aa3b4421415bbf380a578ba7ad426149  MixStrict.lean
+481ef7e324259bbcda5768b2640b69eb5c47d4d9228b108b64b4f52a1312d606  MixSuffix.lean
+17aeee1e97c75135ce6cb193e9dfc9633731917a16ad3f3bf290fabc76c3b6a5  MixTensor.lean
+8b5e7b0add391e70490c97d73823204c438d1116888e3431b856ac67a1f862d1  MixTile.lean
+fa6d5ee41298e263bc6646d01f6e2ba2742c4db596890587e845d3d0f26286b2  MixTransport.lean
+eb8cb6f0abf6a59d9d8d79045dd4bac0ce4648b5fa3d8f2a75f18a732bb55660  MixUnit.lean
+6f11bf293cc4da75b67fb2717d6c1d91faca15e94140c9c051cb793428dbb796  MixUp.lean
+d77054ca007f9b5bf2d6e50941982b9fa4d7abda17727032a9c4ab419962baa1  MixWitness.lean
+e2fd1736d0956387ae3e38e37a5c913571f1d11b9a3f919e4b09a74dba3984d2  SlideBraiding.lean
+7d40b0a9c899c1410c77d8e3a92f33e74ac59c29427a90afbecc997efbb9628c  SlideCells.lean
+10acd9080948d2e4ded7220802e219f91d7f950d5b5e03c0e805f8a4c60d2234  SlideChart.lean
+538553ce0581c85f495acaa98ad31161e8d46037ab4de745d8515c68362fef30  SlideCompare.lean
+3971af62dc1c6d1c6949aaf63c2d2eca4d8b5a32ef131d05e6a8f172f6226813  SlideCompose.lean
+8f423f7a62b069385a7f5fcc27fc1889db963e3d14347848a06ead6d482063ff  SlideCube.lean
+e2b56ae4ece8fbb1849b9afcd66301b08767c1a551558e5ea655fd6c6223300c  SlideExpand.lean
+9743d1ae5071982a8932cffb17af45833e742a60eef45d490cb365a6543de9ba  SlideFlat.lean
+124886a7efcc9cb40342f43396555f559e79f83112e0939277417017d4ba9e28  SlideFrame.lean
+b09818edd6f65eca8a9f49a05019fdd12a74ca49f37bd219e056c6710f280b45  SlideIdle.lean
+0f28cef8368a65e6da7f3a87169cccd61cf94a772d66ec305ba81cc0e447e595  SlideInclusion.lean
+55b46afbd0d83b18714fa6e39fee7638487699edb69eedc72e61914d19a2fa3b  SlideLaws.lean
+7d6f1068039802b3b0fb84bf64b3cd784d1119d123e661fdade9ba2c2196a594  SlideLift.lean
+f9cbead60bfdbc035bcd5a807826e3476784a8c538b34ecfdf7bee5eca037ecc  SlideMoves.lean
+b23be8694e849d825a7874f08cb8e2acf8f60f91dbbc626f41aefd81683998bf  SlideNames.lean
+9d8c7bf947ef2fa86014967d8d8492f6e819405e1925467638b2f9f460db8fa2  SlideNat.lean
+48957d158ca0a7c8bab57a9f18c4938d2cb24e48338b585f1a06185fe887e3c7  SlidePads.lean
+ee149ecc4af5ffcf71c0feadc7e8f692372633979467aa360787bf626fbde15b  SlidePaths.lean
+ccf13fd05ddf273455f09c9522c876d492e458e1692c26a756d1736876dd6ccf  SlideResolution.lean
+619df75588ee25f2ff4b50473beb720e0c1e00ca7b943fd59d85f00e05667232  SlideReturn.lean
+76e4630a1c4b3ca3a71d0b083dd40e8d75dba12226eb87b2ef4581d2ac4e844b  SlideSharp.lean
+dc0b63b1d9ed891d6d1990c91d452e3b055b87c0ba30e28a90acb0b05a46b6ee  SlideSquare.lean
+cb90df5b9a70564ff2a437462e05de8283117cf8528224b5c563f39ee1135b57  SlideSwap.lean
+334fd84554fb61a2f017d8bbfc33dc83f0ecb3742ab03e264712a471c4b51581  SlideTensor.lean
+23242a35f03d05c2a2568d43abf86b9990c59d923d856d3d1441de6b5f205d94  SlideTheorem.lean
+c1ecadb632d358bd2028e99d6617389b4d30efe7e493b629058cc638763edc4b  SlideWitness.lean
+All checks complete
