@@ -1,0 +1,17 @@
+name = "crans-4tas-dichotomy"
+version = "0.1.0"
+defaultTargets = ["CransDichotomy", "CransSlides"]
+
+[[require]]
+name = "dhtt-tricategories"
+git = "https://github.com/acemoglu/dhtt-tricategories-lean4"
+rev = "main"
+
+[[lean_lib]]
+name = "CransDichotomy"
+roots = ["CransDichotomy"]
+
+[[lean_lib]]
+name = "CransSlides"
+srcDir = "CransSlides-staging"
+roots = ["CellComparison", "CellCritical", "CellDiamond", "CellEval", "CellExchange", "CellGrid", "CellPaths", "CellRestriction", "CellRoute", "CellSix", "CellSuffix", "FullAxioms", "FullHexagons", "FullMonoidal", "FullSharp", "GridAssociativity", "GridBase", "GridCoherence", "GridImages", "GridInduction", "GridInsertion", "GridLocal", "GridPacking", "GridRead", "GridResults", "GridShort", "GridSteps", "GridWitness", "JointProbe", "JointWeight", "MixAction", "MixAssoc", "MixBiequiv", "MixBoundary", "MixCalculus", "MixConj", "MixDown", "MixEval", "MixGray", "MixGrayCore", "MixInter", "MixPadding", "MixPaste", "MixPlain", "MixPrefix", "MixResults", "MixSection", "MixSharp", "MixStrict", "MixSuffix", "MixTensor", "MixTile", "MixTransport", "MixUnit", "MixUp", "MixWitness", "SlideBraiding", "SlideCells", "SlideChart", "SlideCompare", "SlideCompose", "SlideCube", "SlideExpand", "SlideFlat", "SlideFrame", "SlideIdle", "SlideInclusion", "SlideLaws", "SlideLift", "SlideMoves", "SlideNames", "SlideNat", "SlidePads", "SlidePaths", "SlideResolution", "SlideReturn", "SlideSharp", "SlideSquare", "SlideSwap", "SlideTensor", "SlideTheorem", "SlideWitness", "WeakAction", "WeakAlternating", "WeakAssembly", "WeakAssociativity", "WeakAssociator", "WeakAudit", "WeakBraidMod", "WeakBraiding", "WeakBridge", "WeakComparison", "WeakComposite", "WeakConjugation", "WeakCritical", "WeakCuts", "WeakEvaluation", "WeakFour", "WeakFrames", "WeakFullAxioms", "WeakFullHexagons", "WeakFullMonoidal", "WeakFullSharp", "WeakFullTransport", "WeakGPS", "WeakGray", "WeakGrid", "WeakHexTransport", "WeakInclusion", "WeakJoin", "WeakLocal", "WeakMapAdj", "WeakMix", "WeakMove", "WeakNaturality", "WeakNonStrict", "WeakNormCoherence", "WeakNormalize", "WeakPassage", "WeakPaths", "WeakPost", "WeakRepair", "WeakReplace", "WeakResolution", "WeakSlide", "WeakTensor", "WeakTensorFrames", "WeakUnits", "WeakWitness"]

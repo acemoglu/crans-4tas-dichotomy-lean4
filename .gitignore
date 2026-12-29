@@ -1,0 +1,14 @@
+# Lean / Lake build artifacts
+/.lake/
+*.olean
+*.ilean
+*.c
+*.trace
+*.hash
+*.olean.private
+*.olean.server
+
+# Archives & OS clutter
+*.zip
+/archive/
+.DS_Store

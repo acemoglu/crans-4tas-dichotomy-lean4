@@ -1,0 +1,16 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/acemoglu/dhtt-tricategories-lean4",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "44fc310b4e1a71c5c298dcb59b32f12cd9e72ec6",
+   "name": "«dhtt-tricategories»",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "main",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "«crans-4tas-dichotomy»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
