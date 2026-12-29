@@ -1,0 +1,164 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+New module directory, warningAsError=true
+Checking WordBridge
+'TriDHTT.CransPowers.Coherent.WordBridge.evalWord' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.eval_local' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.singleton' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.singleton_sign' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.singleton_local' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.cover' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.tensorIso' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.unitIso' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.word_local_and_onto' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.WordBridge.four_word' depends on axioms: [propext, Quot.sound]
+Checking WordReverse
+'TriDHTT.CransPowers.Coherent.Reverse.Concrete.split' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Reverse.Concrete.back_local' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.Concrete.four_return' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.descend' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.fullyFaithful' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.essentiallySurjective' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.fromWords' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.fromWords_local' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.cycle' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Reverse.cyclic_return' depends on axioms: [propext, Quot.sound]
+Checking SignedAdjunction
+'TriDHTT.CransPowers.Coherent.Equiv.Pair.adj' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Equiv.sameObjects' does not depend on any axioms
+Checking WordTransport
+'TriDHTT.CransPowers.Coherent.Equiv.zig' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.zag' depends on axioms: [propext, Quot.sound]
+Checking WordBiequivalence
+'TriDHTT.CransPowers.Coherent.Equiv.unit' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.counit' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.wordBiequivalence' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.cyclic' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.four_noncollapse' depends on axioms: [propext, Quot.sound]
+Checking WordTensorator
+'TriDHTT.CransPowers.Coherent.Equiv.braiding' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.padL' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.padR' depends on axioms: [propext, Quot.sound]
+Checking WordMoves
+'TriDHTT.CransPowers.Coherent.Equiv.moveL_sign' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.moveR_sign' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.swap_sign' depends on axioms: [propext, Quot.sound]
+Checking WordBraided
+'TriDHTT.CransPowers.Coherent.Equiv.braided' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.cyclicBraided' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.four_braided' depends on axioms: [propext, Quot.sound]
+Checking WordReadout
+'TriDHTT.CransPowers.Coherent.Equiv.readout' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.coords' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.split_l' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.split_r' depends on axioms: [propext, Quot.sound]
+Checking WordLaws
+'TriDHTT.CransPowers.Coherent.Equiv.wordLaws' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.tensor_hex' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.coherent_word_equivalence' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.cyclic_represents' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Equiv.four_verified' depends on axioms: [propext, Quot.sound]
+Checking WordFlatten
+'TriDHTT.CransPowers.Coherent.Flatten.canonical' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Flatten.stabilization' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Flatten.stabilization_laws' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Flatten.four_stabilization' depends on axioms: [propext, Quot.sound]
+Checking WordSetoid
+'TriDHTT.CransPowers.Coherent.TestMonoid.laws' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.TestMonoid.sharp' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.TestMonoid.fromSplit' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.toSplit' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.TestMonoid.split_iff' depends on axioms: [propext, Quot.sound]
+Checking WordChoice
+'TriDHTT.CransPowers.Coherent.TestMonoid.fromEquivalence' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.equivalence_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.braided_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.decideGate' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.split_gate' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.word_gate' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.braided_gate' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.word_implies_sections' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.split_implies_em' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.TestMonoid.braided_implies_em' depends on axioms: [propext, Quot.sound]
+Checking WordForward
+'TriDHTT.CransPowers.Coherent.Forward.forward' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Forward.upgrade' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Forward.balanced' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Forward.complete_laws' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Forward.forward_hex' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Forward.arbitrary_upgrade_implies_em' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Forward.four_forward' depends on axioms: [propext, Quot.sound]
+Checking WordSearch
+'TriDHTT.CransPowers.Coherent.Search.extract' does not depend on any axioms
+'TriDHTT.CransPowers.Coherent.Search.find' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Search.finiteCells' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Search.checkQ' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Search.split' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Search.resolution' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Search.resolution_laws' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Search.cyclic_search' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Search.four_search' depends on axioms: [propext, Quot.sound]
+Checking WordBoundary
+'TriDHTT.CransPowers.Coherent.Boundary.sample' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Boundary.effective' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Boundary.splitFromDetector' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Boundary.detectorFromWord' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Boundary.split_iff_detector' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Boundary.word_iff_detector' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Boundary.braided_iff_detector' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.Boundary.pointwise_implies_lpo' depends on axioms: [propext, Quot.sound]
+Checking WordDecorate
+'TriDHTT.CransPowers.Coherent.Decorate.gray' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Decorate.product' depends on axioms: [propext]
+'TriDHTT.CransPowers.Coherent.Decorate.coherent' depends on axioms: [propext]
+Checking WordOddChoice
+'TriDHTT.CransPowers.Coherent.OddChoice.split' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.constant' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.sectionOfEquivalence' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.split_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.equivalence_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.braided_iff' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.odd_witness' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.odd_gate' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.odd_implies_em' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.listed' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.detector' depends on axioms: [propext, Quot.sound]
+'TriDHTT.CransPowers.Coherent.OddChoice.odd_iff_detector' depends on axioms: [propext, Quot.sound]
+     263 SignedAdjunction.lean
+     174 WordBiequivalence.lean
+     147 WordBoundary.lean
+     183 WordBraided.lean
+     222 WordBridge.lean
+     151 WordChoice.lean
+     303 WordDecorate.lean
+     146 WordFlatten.lean
+     419 WordForward.lean
+     197 WordLaws.lean
+     110 WordMoves.lean
+     222 WordOddChoice.lean
+     133 WordReadout.lean
+     374 WordReverse.lean
+     218 WordSearch.lean
+     297 WordSetoid.lean
+     242 WordTensorator.lean
+     245 WordTransport.lean
+    4046 total
+Forbidden tokens scan passed
+3145dee1420dc210d408f950ea54bffee5be6a3d5b59e3608cb70aa191cacea9  SignedAdjunction.lean
+9c87c9d3d3e726fcbd0c7e6ac8b0aefe9f5a06765bb2befff51bb5778fc01ad1  WordBiequivalence.lean
+5e98208a3f8be0073d436debe23a51e92e15d73029c6aec37768533eae805e55  WordBoundary.lean
+6eb1988cd014273d7164c4cf6b17f110bac9fc39032ebdc9af8b46f2368ca2dc  WordBraided.lean
+2d5895575378f9b2c871c7a707c1d2f37b9df5a92bf8401c53520364c0202e97  WordBridge.lean
+bdf636d310916a2da378d6bf978595eaedf6e4a829eafd2de5ab432ea494c8ba  WordChoice.lean
+8c980bfea436cdbc0956d01f034370bc6863506836fdfec82c5b129d157f6d2c  WordDecorate.lean
+35cdfc0997b6a2d451a42da6598c5bc968cfe7e8c0e6e2ae3cc88ac6d038f754  WordFlatten.lean
+168bd320114522abe48f1fff99c92a9edffb5578038e38a22ff4d2422a8dec75  WordForward.lean
+0f74952a89237daaeef72dbaffe0280d5a8862fdbe2f5e27a41cb47ee0de8cc0  WordLaws.lean
+16e7a30322ecce3fad067ba05d05cfcf6db71deb743543fd95aa33cdebab0e40  WordMoves.lean
+e7feb993e1d95dda2ac832fa638ffeb0bdaa7492c866cdbd05ebd27dc7664342  WordOddChoice.lean
+2fac8ca8f739a6772f3c0856150dfcd1d55e5e9ba5f183627c12463a4d271a4e  WordReadout.lean
+f262fcbd11d03df7f9ffec432073fc053d313bed35aacd6af5fd6f1a39eacd28  WordReverse.lean
+f659c21d1912067a24284f0ce7299353340600c4afbde950a93f21b3195efb8e  WordSearch.lean
+268513ed21d0c3aabf7643d604b445e1fb874e421ece491b3dae39738ae13471  WordSetoid.lean
+04bdb41bfe0249051b2ad0756a394fc05f9c29daa72fe65ead456d5166b14d9d  WordTensorator.lean
+17e774b2ba34775d2bd7fafad01104125ddf5ffe6ab37ceda14f355152dfa633  WordTransport.lean
+All eighteen modules checked
