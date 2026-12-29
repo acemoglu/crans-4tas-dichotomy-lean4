@@ -38,10 +38,17 @@ Every theorem depends at most on `[propext, Quot.sound]`.
 
 ---
 
-## Honest Scope Notes
-1. In `WeakFullInput T a`, the 10 higher coherence laws (`CoherentSplits`) are stated on the GPS-semistrictified Gray-monoid `strictPoint T a`; a dedicated transport bridge from raw modification equations on `T.hom a a` across `gpsCoherence` is not yet packaged separately.
-2. `FullPassage` exposes both legs with their respective higher coherence (`gpsBraidMod` `InvertibleModification` on the GPS leg, and full two-sided `FullTwoSided` on the sharp-resolution leg) rather than composing them into a single bundled `FullBraidedMonoidalBiequiv`.
-3. This repository addresses the **doubly-degenerate 4-tas / braided monoidal bicategory** case (MathOverflow #513751), not the general weak 4-category / 4-tas conjecture.
+## Honest Scope & Definition Notes
+1. **Unit-normalised `FullBraided`:** `FullBraided` assumes strict unit normalisation $R_{I,x} = \mathrm{id}_x$, $R_{x,I} = \mathrm{id}_x$ (following Crans 2000 §3); weak unit isomorphisms $R_{I,x} \cong \mathrm{id}_x$ are normalised into `FullBraided` via `WeakNormCoherence.fullNormalizedBraiding`.
+2. **`FullTwoSided` vs. single-direction biequivalence:** Each direction (`out` and `into`) of `FullTwoSided` is a full `FullBraidedMonoidalBiequiv` (matching the standard single-map textbook definition); the underlying `unit`/`counit` linking `out` and `into` are bicategorical `PseudonaturalAdjointEquiv`s (not bundled as monoidal 2-modifications).
+3. **Witness coverage:**
+   - `WeakFour` (`CransSlides-staging/WeakFour.lean`): non-trivial 2-cells (`Bool` signs) and non-canonical `hex₁` through `full_sharp_resolution`;
+   - `WeakJoin` (`CransSlides-staging/WeakWitness.lean`): braiding with no strict left or right 1-cell inverse (`Join.no_inverse`) through `full_sharp_resolution`;
+   - `WeakNonStrict.Nand` (`CransSlides-staging/WeakNonStrict.lean`): non-associative `GPSTricategory` with non-trivial `Hom2 = Bool` (`distinctImages`) through `weakResolution`;
+   - `WeakFullTransport.WeakWitness` (`CransSlides-staging/WeakFullTransport.lean`): non-associative, non-unital, no-strict-inverse `GPSTricategory` (locally thin `Hom2 = Unit`) end-to-end through `fullWeakPassage`.
+4. **Mod-4 period obstruction:** `Period.exponent_mod_four_of` (`CransDichotomy/Period.lean`) requires only `MixedReadout` (no `Coordinates.faithful` / `|Hom2| ≤ 2` restriction).
+5. **Weak GPS passage scope:** In `WeakFullInput T a`, the 10 higher coherence laws (`CoherentSplits`) are stated on the GPS-semistrictified Gray-monoid `strictPoint T a`; a dedicated transport bridge from raw modification equations on `T.hom a a` across `gpsCoherence`, and composing both legs of `FullPassage` into a single `FullBraidedMonoidalBiequiv`, are left as future packaging.
+6. **Dimension scope:** This repository addresses the **doubly-degenerate 4-tas / braided monoidal bicategory** case (MathOverflow #513751), not the general weak 4-category / 4-tas conjecture.
 
 ---
 

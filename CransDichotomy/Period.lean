@@ -114,8 +114,24 @@ private theorem castBit {x y : A.Obj} (e : x = y) :
   cases e
   exact (F.mapIdHom x).2.symm
 
-/-- Extract biadditivity from the actual invertible split cells. -/
-def squareData (w : Laws A F) : SquareData A.Obj A.tensor where
+/-- Minimal readout hypotheses required for the modulo-4 period obstruction:
+whiskering invariance on 1-cells and the mixed four-object sign equation.
+Crucially, `Coordinates.faithful` (`|Hom2| ≤ 2`) is NOT required. -/
+structure MixedReadout (A : BraidedGrayMonoid) (F : Read A) : Prop where
+  left : ∀ x {y z} (f : A.Hom y z), F.mapHom (A.whiskerL x f) = F.mapHom f
+  right : ∀ {y z} (f : A.Hom y z) x, F.mapHom (A.whiskerR f x) = F.mapHom f
+  mixed : ∀ a b c d,
+    splitL A F a b (A.tensor c d) ⊕ₛ splitR A F a c d ⊕ₛ splitR A F b c d =
+      splitR A F (A.tensor a b) c d ⊕ₛ
+        splitL A F a b c ⊕ₛ splitL A F a b d ⊕ₛ (F.mapHom (A.R a c) && F.mapHom (A.R b d))
+
+theorem mixedReadoutOfLaws {A : BraidedGrayMonoid} {F : Read A} (w : Laws A F) :
+    MixedReadout A F :=
+  ⟨w.left, w.right, fun a b c d => (w.blocks a b c d).2.2⟩
+
+/-- Extract biadditivity from the actual invertible split cells, without assuming
+`Coordinates.faithful`. -/
+def squareDataOf (w : MixedReadout A F) : SquareData A.Obj A.tensor where
   r x y := F.mapHom (A.R x y)
   h := splitL A F
   j := splitR A F
@@ -132,7 +148,11 @@ def squareData (w : Laws A F) : SquareData A.Obj A.tensor where
     simp only [GrayMonoid.splitSecond,addBit (A := A) (F := F),castBit (A := A) (F := F),
       w.right,w.left,Bool.false_xor,Bool.xor_false]
     exact Bool.xor_comm _ _
-  mixed a b c d := (w.blocks a b c d).2.2
+  mixed := w.mixed
+
+/-- Backward-compatible wrapper extracting `SquareData` from `Laws A F`. -/
+def squareData (w : Laws A F) : SquareData A.Obj A.tensor :=
+  squareDataOf (mixedReadoutOfLaws w)
 
 def powers (A : BraidedGrayMonoid) (x : A.Obj) : Nat → A.Obj
   | 0 => A.unit
@@ -146,27 +166,43 @@ theorem powers_add (x : A.Obj) (m n : Nat) :
     exact (A.G.assoc₁ (powers A x m) (powers A x n) x).symm.trans (congrArg (fun y => A.tensor y x) ih)
 
 /-- The exponent class mod 4 survives every literal equality, including
-in non-sharp models. It need not survive equivalence of objects. -/
-theorem exponent_mod_four (w : Laws A F) (x : A.Obj)
+in non-sharp models and models with arbitrary (unfaithful) `Hom2` sets.
+It need not survive equivalence of objects. -/
+theorem exponent_mod_four_of (w : MixedReadout A F) (x : A.Obj)
     (odd : F.mapHom (A.R x x) = true) {m n : Nat}
     (e : powers A x m = powers A x n) : m%4 = n%4 := by
-  apply (squareData w).mod_four (powers A x) (powers_add x) _ e
+  apply (squareDataOf w).mod_four (powers A x) (powers_add x) _ e
   have one : powers A x 1 = x := A.G.id_comp₁ x
   rw [one]
   exact odd
 
-theorem gap_divisible (w : Laws A F) (x : A.Obj)
+theorem gap_divisible_of (w : MixedReadout A F) (x : A.Obj)
     (odd : F.mapHom (A.R x x) = true) {m d : Nat}
     (e : powers A x m = powers A x (m+d)) : 4 ∣ d := by
-  have eq := exponent_mod_four w x odd e
+  have eq := exponent_mod_four_of w x odd e
   omega
 
 /-- In particular, there are at least four literal objects on the orbit. -/
-theorem four_distinct (w : Laws A F) (x : A.Obj) (odd : F.mapHom (A.R x x) = true)
+theorem four_distinct_of (w : MixedReadout A F) (x : A.Obj) (odd : F.mapHom (A.R x x) = true)
     (i j : Fin 4) (e : powers A x i.val = powers A x j.val) : i = j := by
-  have a := exponent_mod_four w x odd e
+  have a := exponent_mod_four_of w x odd e
   rw [Nat.mod_eq_of_lt i.isLt,Nat.mod_eq_of_lt j.isLt] at a
   exact Fin.ext a
+
+/-- Backward-compatible specialization of `exponent_mod_four_of` to `Laws A F`. -/
+theorem exponent_mod_four (w : Laws A F) (x : A.Obj)
+    (odd : F.mapHom (A.R x x) = true) {m n : Nat}
+    (e : powers A x m = powers A x n) : m%4 = n%4 :=
+  exponent_mod_four_of (mixedReadoutOfLaws w) x odd e
+
+theorem gap_divisible (w : Laws A F) (x : A.Obj)
+    (odd : F.mapHom (A.R x x) = true) {m d : Nat}
+    (e : powers A x m = powers A x (m+d)) : 4 ∣ d :=
+  gap_divisible_of (mixedReadoutOfLaws w) x odd e
+
+theorem four_distinct (w : Laws A F) (x : A.Obj) (odd : F.mapHom (A.R x x) = true)
+    (i j : Fin 4) (e : powers A x i.val = powers A x j.val) : i = j :=
+  four_distinct_of (mixedReadoutOfLaws w) x odd i j e
 
 end
 

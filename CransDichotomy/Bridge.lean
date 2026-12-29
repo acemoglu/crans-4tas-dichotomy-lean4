@@ -131,15 +131,20 @@ abbrev Bicategory.castHom2 (B : Bicategory) {x y : B.Obj} {f₁ f₂ g₁ g₂ :
     (hf : f₁ = f₂) (hg : g₁ = g₂) (α : B.Hom2 f₂ g₁) : B.Hom2 f₁ g₂ :=
   B.vcomp (hg ▸ B.id₂ g₁) (B.vcomp α (hf ▸ B.id₂ f₁))
 
-/-- A **braided Gray-monoid** (Crans 2000; Bourke–Lobbia 2026), completely polymorphic
-and independent of any specific target model.
+/-- A **core braided Gray-monoid** interface (target-agnostic, zero reference to `Four`).
 
 It equips a `GrayMonoid` with:
-- invertible braiding 1-cells `R, S`;
-- invertible naturality 2-cells `move₁, move₂` satisfying unit, composition,
-  2-cell naturality, and braided interchange laws;
-- invertible hexagon 2-cells `hex₁, hex₂` satisfying unit, 3-variable naturality,
-  4-variable associativity, mixed interchange, and Yang–Baxter/incubator laws. -/
+- strictly invertible braiding 1-cells `R, S` (`R_inv, R_rev`) and strict unit laws
+  `R_unitL, R_unitR`;
+- invertible naturality 2-cells `move₁, move₂` satisfying 2-cell naturality,
+  identity, composition, and braided interchange laws (`move₁_nat2`, `move₂_nat2`,
+  `move₁_id`, `move₂_id`, `move₁_comp`, `move₂_comp`, `move_interchange`);
+- invertible hexagon 2-cells `hex₁, hex₂`.
+
+Note: the 16 higher coherence axioms (6 hexagon unit laws, 6 three-variable
+naturality laws, B1–B3 associativity/mixed laws, and B4 Yang–Baxter) and
+adjoint-equivalence (non-strict-inverse) braidings are formalised separately in
+`CransSlides-staging/WeakFullAxioms.lean` (`FullBraided`, `FullCrans4Tas`). -/
 structure BraidedGrayMonoid extends GrayMonoid where
   R : ∀ x y : toGrayMonoid.Obj, toGrayMonoid.Hom (toGrayMonoid.tensor x y) (toGrayMonoid.tensor y x)
   S : ∀ x y : toGrayMonoid.Obj, toGrayMonoid.Hom (toGrayMonoid.tensor y x) (toGrayMonoid.tensor x y)
@@ -458,8 +463,8 @@ end StandardCrans4Tas
 section MonoidalBiequiv
 variable {A B : BraidedGrayMonoid}
 
-/-- A **standard weak braided monoidal biequivalence** between arbitrary braided
-Gray-monoids `A` and `B` (zero reference to `Four`).
+/-- A **core weak braided monoidal biequivalence** between arbitrary `BraidedGrayMonoid`s
+`A` and `B` (zero reference to `Four`).
 
 It consists of:
 - a two-sided local `Biequivalence` on hom-bicategories `A.homBicat ≃ B.homBicat`
@@ -467,10 +472,13 @@ It consists of:
 - weak monoidal tensorator `t` and unit `e` (internal equivalences in `B.homBicat`)
   with invertible cubical naturality 2-cells `l, r` satisfying the cubical
   interchange, 2-cell naturality, identity, and composition laws;
-- invertible associativity and unit comparison 2-cells `a, lu, ru` satisfying
-  naturality, pentagon, triangle, and left/right unit laws;
-- invertible braiding comparison 2-cells `b` satisfying unit, `move₁`/`move₂`
-  naturality, and both hexagon coherence laws in `B.homBicat`. -/
+- invertible associativity and unit comparison 2-cells `a, lu, ru`;
+- invertible braiding comparison 2-cells `b` satisfying `move₁`/`move₂` naturality
+  (`b_move₁`, `b_move₂`) in `B.homBicat`.
+
+Note: the 6 higher preservation laws (`pentagon`, `tri_left`, `tri_mid`, `tri_right`,
+`b_hex₁`, `b_hex₂`) are formalised in `CransSlides-staging/WeakFullAxioms.lean`
+(`FullBraidedMonoidalBiequiv`). -/
 structure StandardBraidedMonoidalBiequiv (A B : BraidedGrayMonoid) where
   /-- Two-sided local biequivalence on hom-bicategories `A.homBicat ≃ B.homBicat`. -/
   homEquiv : Biequivalence A.homBicat B.homBicat
